@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # AdaptAES | Adaptive AES-ARX Encryption & Cryptanalysis
 
 **A research-driven cryptographic engineering project exploring the trade-off between encryption latency, adaptive round allocation and attack resilience.**
@@ -78,6 +77,10 @@ The hybrid's separate timing study measured 1.897 ms for 256 bytes versus 2.288 
 
 The pipeline extracts transport lengths from six anonymized captures, generates synthetic plaintexts of matching lengths, and evaluates latency, throughput, avalanche effect, entropy and correlation. Research scripts, summary CSVs and plots are retained alongside the application. The original hybrid research archive includes SHA-256 provenance.
 
+## Live workbench
+
+Deploy the complete React and Python workbench with [Render Blueprint](https://dashboard.render.com/select-repo?type=blueprint). Connect this repository, select the ender.yaml blueprint, and use the public service URL shown after deployment. The API and frontend share one origin, so encryption and research controls work together.
+
 ## Quick start
 
 Requires Python 3.10+, Node.js 22+ and npm.
@@ -115,6 +118,3 @@ AdaptAES is an educational research prototype, not a production encryption stand
 Ireshi Rawat and Ayati Rauthan — Computer and Communication Engineering, Manipal Institute of Technology.
 
 Dataset: [HIKARI-2021](https://doi.org/10.5281/zenodo.6463389). Standard: [NIST FIPS 197](https://doi.org/10.6028/NIST.FIPS.197-upd1).
-=======
-# AdaptAES
->>>>>>> 023bd9a6ea7573fc915b426ac0648dfa4ac2aada

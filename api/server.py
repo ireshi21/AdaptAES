@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import mimetypes
+import os
 import multiprocessing as mp
 import queue
 import threading
@@ -107,10 +108,11 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--port',type=int,default=8000);args=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--port',type=int,default=int(os.environ.get('PORT',8000)));args=parser.parse_args()
     if not (WEB/'index.html').exists():raise SystemExit('Build the frontend first: cd web && npm install && npm run build')
-    server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler)
-    print(f'AdaptAES workbench: http://127.0.0.1:{args.port}',flush=True)
+    host=os.environ.get('HOST','127.0.0.1')
+    server=ThreadingHTTPServer((host,args.port),Handler)
+    print(f'AdaptAES workbench: http://{host}:{args.port}',flush=True)
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:

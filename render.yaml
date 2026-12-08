@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: adaptaes-workbench
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/config
