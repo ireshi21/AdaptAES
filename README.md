@@ -79,7 +79,7 @@ The pipeline extracts transport lengths from six anonymized captures, generates 
 
 ## Live workbench
 
-Deploy the complete React and Python workbench with [Render Blueprint](https://dashboard.render.com/select-repo?type=blueprint). Connect this repository, select the ender.yaml blueprint, and use the public service URL shown after deployment. The API and frontend share one origin, so encryption and research controls work together.
+[Launch the live AdaptAES workbench](https://adaptaes.onrender.com/) to encrypt a message, inspect AES and ARX rounds, compare methods, and explore the recorded research. The React frontend and Python API run together. The free service may take about a minute to wake after inactivity.
 
 ## Quick start
 
