@@ -1,0 +1,37 @@
+{
+  "dataset_name": "Monday_2021-03-29_anonymized",
+  "payload_records": 50,
+  "timing_rows": 150,
+  "manifest": "results/payloads/Monday_2021-03-29_anonymized_payload_manifest.csv",
+  "payload_bin": "results/payloads/Monday_2021-03-29_anonymized_payloads.bin",
+  "timings_csv": "results/timings/Monday_2021-03-29_anonymized_timings.csv",
+  "modes": {
+    "standard_aes_10": {
+      "payload_count": 50,
+      "mean_encryption_time_ns": 55545451.66,
+      "median_encryption_time_ns": 32514471.5,
+      "mean_decryption_time_ns": 99094711.32,
+      "median_decryption_time_ns": 57826764.0,
+      "mean_throughput_mb_s": 0.04007485558439987,
+      "mean_rounds_used": 10.0
+    },
+    "fixed_reduced_aes_4": {
+      "payload_count": 50,
+      "mean_encryption_time_ns": 21952212.06,
+      "median_encryption_time_ns": 12813008.5,
+      "mean_decryption_time_ns": 36307050.3,
+      "median_decryption_time_ns": 21243078.5,
+      "mean_throughput_mb_s": 0.10195802402604118,
+      "mean_rounds_used": 4.0
+    },
+    "adaptaes": {
+      "payload_count": 50,
+      "mean_encryption_time_ns": 54949708.82,
+      "median_encryption_time_ns": 32608069.0,
+      "mean_decryption_time_ns": 97672098.9,
+      "median_decryption_time_ns": 58013594.0,
+      "mean_throughput_mb_s": 0.056229635459793856,
+      "mean_rounds_used": 8.12
+    }
+  }
+}
