@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AdaptAES | Adaptive AES-ARX Encryption & Cryptanalysis
 
 **A research-driven cryptographic engineering project exploring the trade-off between encryption latency, adaptive round allocation and attack resilience.**
@@ -114,3 +115,6 @@ AdaptAES is an educational research prototype, not a production encryption stand
 Ireshi Rawat and Ayati Rauthan — Computer and Communication Engineering, Manipal Institute of Technology.
 
 Dataset: [HIKARI-2021](https://doi.org/10.5281/zenodo.6463389). Standard: [NIST FIPS 197](https://doi.org/10.6028/NIST.FIPS.197-upd1).
+=======
+# AdaptAES
+>>>>>>> 023bd9a6ea7573fc915b426ac0648dfa4ac2aada
