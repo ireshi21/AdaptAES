@@ -4,6 +4,10 @@
 
 Built with Python, React, JavaScript, NumPy and Matplotlib at Manipal Institute of Technology, 2026.
 
+## Live workbench
+
+[Launch the live AdaptAES workbench](https://adaptaes.onrender.com/) to encrypt a message, inspect AES and ARX rounds, compare methods, and explore the recorded research. The React frontend and Python API run together. The free service may take about a minute to wake after inactivity.
+
 ## Project highlights
 
 | Research milestone | Recorded result |
@@ -76,10 +80,6 @@ The hybrid's separate timing study measured 1.897 ms for 256 bytes versus 2.288 
 ## Engineering and reproducibility
 
 The pipeline extracts transport lengths from six anonymized captures, generates synthetic plaintexts of matching lengths, and evaluates latency, throughput, avalanche effect, entropy and correlation. Research scripts, summary CSVs and plots are retained alongside the application. The original hybrid research archive includes SHA-256 provenance.
-
-## Live workbench
-
-[Launch the live AdaptAES workbench](https://adaptaes.onrender.com/) to encrypt a message, inspect AES and ARX rounds, compare methods, and explore the recorded research. The React frontend and Python API run together. The free service may take about a minute to wake after inactivity.
 
 ## Quick start
 
