@@ -6,7 +6,7 @@ Built with Python, React, JavaScript, NumPy and Matplotlib at Manipal Institute 
 
 ## Live workbench
 
-[Launch the live AdaptAES workbench](https://adaptaes.onrender.com/) to encrypt a message, inspect AES and ARX rounds, compare methods, and explore the recorded research. The React frontend and Python API run together. The free service may take about a minute to wake after inactivity.
+**Click here to launch and try the frontend: [AdaptAES Live Demo](https://adaptaes.onrender.com/).** You can encrypt a message, inspect AES and ARX rounds, compare methods, and explore the research results. The free demo may take about a minute to wake after inactivity.
 
 ## Project highlights
 
